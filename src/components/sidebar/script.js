@@ -29,6 +29,7 @@ class AppSidebar extends HTMLElement {
 
         this.shadowRoot.appendChild(globalStyles);
         this.shadowRoot.appendChild(componentStyles);
+
         this.shadowRoot.appendChild(templateContent);
 
         const currentPath = window.location.pathname;
